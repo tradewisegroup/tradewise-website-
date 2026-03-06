@@ -1,0 +1,176 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+
+const beforeAfter = [
+  { before: "Putting out fires every single day", after: "Working ON the business, not in it" },
+  { before: "Stuck on the tools", after: "Taking 4-week holidays" },
+  { before: "Managing a chaotic, unreliable team", after: "An empowered team that runs itself" },
+  { before: "Shrinking profit margins", after: "Predictable, growing profit" },
+];
+
+const deliverables = [
+  {
+    icon: "🖥️",
+    title: "Full Tech Stack Setup",
+    detail: "We implement and integrate your full business tech stack — including Xero, ServiceM8, and the tools that give you real-time visibility over every job and dollar.",
+  },
+  {
+    icon: "🎯",
+    title: "V/TO™ Kick-off Workshop",
+    detail: "We run your Vision/Traction Organiser workshop to align you and your leadership team on where you're going and exactly how you'll get there.",
+  },
+  {
+    icon: "📅",
+    title: "Weekly Meeting & Scorecard Rhythm",
+    detail: "We install a non-negotiable cadence of weekly Level 10 Meetings and a live scorecard so your team is always accountable and aligned.",
+  },
+  {
+    icon: "📊",
+    title: "Ongoing Financial, HR & Systems Management",
+    detail: "Our team runs your back-office — handling finance reporting, HR processes, and systems documentation — so you never have to again.",
+  },
+];
+---
+
+<MainLayout
+  title="The Lifestyle Builder — TradeWise"
+  description="Our flagship done-for-you service. We implement the full Tradie Operating System (TOS) in your trade business so you can get off the tools and get your life back."
+>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="py-24 px-4 text-white text-center" style="background-color: #1B2A4A;">
+    <div class="max-w-3xl mx-auto">
+      <p
+        class="inline-block text-sm font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full mb-6"
+        style="background-color: #F26522; color: white;"
+      >
+        Tier 2 — The Lifestyle Builder
+      </p>
+      <h1 class="text-4xl sm:text-5xl font-bold leading-tight mb-6">
+        The Lifestyle Builder: Get Your Business Running Without You
+      </h1>
+      <p class="text-lg sm:text-xl text-gray-300 leading-relaxed">
+        This is our flagship done-for-you service. We implement the full Tradie Operating System (TOS) in your business, running your back-office so you can get off the tools and get your life back.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BEFORE & AFTER SECTION
+  ============================================================ -->
+  <section class="bg-white py-20 px-4">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold" style="color: #1B2A4A;">
+          Your Life, Before and After
+        </h2>
+      </div>
+
+      <!-- Column headers -->
+      <div class="grid grid-cols-2 gap-4 mb-4 text-center">
+        <div class="rounded-t-xl py-3 px-4 font-bold text-white text-sm uppercase tracking-widest" style="background-color: #6B7280;">
+          Before TradeWise
+        </div>
+        <div class="rounded-t-xl py-3 px-4 font-bold text-white text-sm uppercase tracking-widest" style="background-color: #F26522;">
+          After TradeWise
+        </div>
+      </div>
+
+      <!-- Rows -->
+      <div class="flex flex-col gap-3">
+        {beforeAfter.map((row) => (
+          <div class="grid grid-cols-2 gap-4">
+            <!-- Before -->
+            <div class="flex items-center gap-3 rounded-lg border border-gray-200 px-5 py-4" style="background-color: #F5F7FA;">
+              <span class="text-gray-400 shrink-0 text-lg" aria-hidden="true">✗</span>
+              <p class="text-gray-600">{row.before}</p>
+            </div>
+            <!-- After -->
+            <div class="flex items-center gap-3 rounded-lg border px-5 py-4" style="background-color: #FFF7F2; border-color: #F26522; border-opacity: 0.3;">
+              <span class="shrink-0 text-lg" style="color: #F26522;" aria-hidden="true">✓</span>
+              <p class="font-medium" style="color: #1B2A4A;">{row.after}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHAT WE IMPLEMENT SECTION
+  ============================================================ -->
+  <section class="py-20 px-4" style="background-color: #F5F7FA;">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-4" style="color: #1B2A4A;">
+          What We Implement in Your Business
+        </h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          We don't just advise. We embed our team into your business and do the work.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        {deliverables.map((item) => (
+          <div class="bg-white rounded-xl border border-gray-200 p-7">
+            <div class="flex items-center gap-4 mb-3">
+              <span class="text-3xl" aria-hidden="true">{item.icon}</span>
+              <h3 class="text-lg font-bold" style="color: #1B2A4A;">{item.title}</h3>
+            </div>
+            <p class="text-gray-600 leading-relaxed">{item.detail}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PRICING SECTION
+  ============================================================ -->
+  <section class="py-20 px-4 text-white text-center" style="background-color: #1B2A4A;">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-10">
+        Simple, Partnership-Based Pricing
+      </h2>
+
+      <div class="rounded-2xl p-10" style="background-color: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);">
+        <p class="text-5xl font-bold mb-2" style="color: #F26522;">
+          $3,500
+          <span class="text-2xl font-semibold text-gray-300">+ GST / month</span>
+        </p>
+        <p class="text-xl font-semibold text-gray-200 mt-4 mb-6">
+          + 10% Profit Share
+        </p>
+        <div class="w-16 h-0.5 mx-auto mb-6" style="background-color: #F26522;"></div>
+        <p class="text-gray-300 text-lg leading-relaxed">
+          We are true partners in your success.<br />
+          <strong class="text-white">When you win, we win.</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA SECTION
+  ============================================================ -->
+  <section class="bg-white py-20 px-4 text-center">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-4" style="color: #1B2A4A;">
+        Ready to Build Your Lifestyle Business?
+      </h2>
+      <p class="text-lg text-gray-600 mb-8">
+        Book a discovery call to see if we're a good fit.
+      </p>
+      <a
+        href="/contact"
+        class="inline-block text-base font-semibold text-white px-8 py-4 rounded transition-opacity hover:opacity-90"
+        style="background-color: #F26522;"
+      >
+        Book a Discovery Call
+      </a>
+    </div>
+  </section>
+
+</MainLayout>

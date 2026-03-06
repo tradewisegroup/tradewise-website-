@@ -1,0 +1,71 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+
+const tiers = [
+  {
+    label: "Tier 1",
+    name: "The Blueprint",
+    href: "/services/the-blueprint",
+    price: "$7,500 one-time",
+    description: "A comprehensive business diagnostic and clear 12-month action plan. The lowest-risk, highest-return investment you can make in your business.",
+    cta: "Learn More",
+  },
+  {
+    label: "Tier 2",
+    name: "The Lifestyle Builder",
+    href: "/services/the-lifestyle-builder",
+    price: "$3,500 + GST/month",
+    description: "Our flagship done-for-you service. We implement the full TOS in your business so you can get off the tools and get your life back.",
+    cta: "Learn More",
+    featured: true,
+  },
+  {
+    label: "Tier 3",
+    name: "The Exit Accelerator",
+    href: "/services/the-exit-accelerator",
+    price: "$6,000 + GST/month",
+    description: "Our premium exit preparation service. We implement the TOS with a laser focus on the 8 Drivers of Value to maximise your sale price.",
+    cta: "Learn More",
+  },
+];
+---
+
+<MainLayout
+  title="Our Services — TradeWise"
+  description="Three tiers of service designed for trade business owners at every stage — more profit, more freedom, or a premium exit."
+>
+  <section class="py-24 px-4 text-white text-center" style="background-color: #1B2A4A;">
+    <div class="max-w-3xl mx-auto">
+      <h1 class="text-4xl sm:text-5xl font-bold leading-tight mb-6">Our Services</h1>
+      <p class="text-lg text-gray-300 leading-relaxed">
+        Three tiers designed to meet you where you are and take you where you want to go.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-white py-20 px-4">
+    <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+      {tiers.map((tier) => (
+        <div
+          class={`flex flex-col rounded-xl border p-8 ${tier.featured ? "shadow-xl" : "border-gray-200"}`}
+          style={tier.featured ? "border-color: #F26522; border-width: 2px;" : ""}
+        >
+          {tier.featured && (
+            <p class="text-xs font-bold uppercase tracking-widest mb-3" style="color: #F26522;">Most Popular</p>
+          )}
+          <p class="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-1">{tier.label}</p>
+          <h2 class="text-2xl font-bold mb-2" style="color: #1B2A4A;">{tier.name}</h2>
+          <p class="text-base font-semibold mb-4" style="color: #F26522;">{tier.price}</p>
+          <p class="text-gray-600 text-sm leading-relaxed flex-grow">{tier.description}</p>
+          <a
+            href={tier.href}
+            class="mt-8 inline-block text-sm font-semibold text-white px-6 py-3 rounded text-center transition-opacity hover:opacity-90"
+            style="background-color: #F26522;"
+          >
+            {tier.cta} →
+          </a>
+        </div>
+      ))}
+    </div>
+  </section>
+</MainLayout>

@@ -1,0 +1,228 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+
+const avatars = [
+  {
+    id: "steve",
+    label: "Tier 1 — The Blueprint",
+    name: "The Curious Improver",
+    nickname: "Steve",
+    tagline: "\"I know I could be more profitable. I just don't know where to start.\"",
+    accentBg: false,
+    goals: [
+      "Understand where his money is actually going",
+      "Fix the cashflow feast-and-famine cycle",
+      "Increase net profit without working more hours",
+      "Get a clear picture of what his business is actually worth",
+    ],
+    pains: [
+      "Drowning in paperwork and quoting at night",
+      "No idea if individual jobs are making money",
+      "Paying too much tax because the finances are a mess",
+      "Feels like he's working hard but going backwards",
+    ],
+    motivation:
+      "Steve doesn't need to be sold on change — he's already suspicious something's wrong. He just needs someone credible to show him the path. He's prepared to invest, but he needs to see the value clearly before he commits. Give him a tangible, low-risk first step.",
+    cta: "Get The Blueprint",
+    href: "/services/the-blueprint",
+  },
+  {
+    id: "dave",
+    label: "Tier 2 — The Lifestyle Builder",
+    name: "The Overwhelmed Operator",
+    nickname: "Dave",
+    tagline: "\"I built a team so I could have freedom. Instead, I'm more trapped than ever.\"",
+    accentBg: true,
+    goals: [
+      "Get off the tools completely within 12 months",
+      "Take a 4-week holiday without the business falling apart",
+      "Build a team that doesn't need him for every decision",
+      "Have a business that runs itself — and is worth something",
+    ],
+    pains: [
+      "First call every morning and last call every night",
+      "Spending his days putting out fires, not building the business",
+      "Team is unaccountable and relies on him for everything",
+      "Profit has stalled despite the business getting bigger",
+    ],
+    motivation:
+      "Dave has already proven he can build something. What he hasn't been able to build is a system around himself. He's exhausted and a little resentful. He doesn't want more advice — he's had plenty of that. He wants someone to actually do it for him. The dream of freedom is the sale. Lead with the outcome.",
+    cta: "Build My Lifestyle Business",
+    href: "/services/the-lifestyle-builder",
+  },
+  {
+    id: "brian",
+    label: "Tier 3 — The Exit Accelerator",
+    name: "The Strategic Seller",
+    nickname: "Brian",
+    tagline: "\"I've spent 25 years building this. I'm not going to let it sell for less than it's worth.\"",
+    accentBg: false,
+    goals: [
+      "Exit in 2–3 years for maximum value",
+      "Understand what his business is actually worth to a buyer",
+      "Remove himself as the key person of influence before the sale",
+      "Leave a legacy his team and family are proud of",
+    ],
+    pains: [
+      "Has no idea what a buyer would actually pay",
+      "Knows the business would struggle without him — and so would a buyer",
+      "Hasn't documented his systems, processes, or IP",
+      "Worried about getting taken advantage of by brokers or buyers",
+    ],
+    motivation:
+      "Brian is strategic, experienced, and proud. He's not looking for a business coach — he's looking for a partner who is as invested in the outcome as he is. He responds to data, credibility, and a clear process. The fee structure matters less than the confidence that his exit will be handled properly.",
+    cta: "Plan My Premium Exit",
+    href: "/services/the-exit-accelerator",
+  },
+];
+---
+
+<MainLayout
+  title="Who We Help — TradeWise"
+  description="TradeWise works with trade business owners at every stage — from the owner wanting more profit, to the operator wanting freedom, to the founder planning a premium exit."
+>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="py-24 px-4 text-white text-center" style="background-color: #1B2A4A;">
+    <div class="max-w-3xl mx-auto">
+      <h1 class="text-4xl sm:text-5xl font-bold leading-tight mb-6">
+        Built for Trade Business Owners at Every Stage.
+      </h1>
+      <p class="text-lg sm:text-xl text-gray-300 leading-relaxed">
+        We work with three types of trade business owners. Each has different goals, different pains, and a different definition of success. Find yourself below.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       AVATAR SECTIONS
+  ============================================================ -->
+  {avatars.map((avatar, i) => (
+    <section
+      class="py-20 px-4"
+      style={avatar.accentBg ? "background-color: #1B2A4A;" : "background-color: white;"}
+    >
+      <div class="max-w-5xl mx-auto">
+
+        <!-- Label + title -->
+        <div class="mb-10">
+          <p
+            class="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-4"
+            style={avatar.accentBg
+              ? "background-color: rgba(242,101,34,0.25); color: #F26522; border: 1px solid #F26522;"
+              : "background-color: #FFF0E8; color: #F26522;"}
+          >
+            {avatar.label}
+          </p>
+          <h2
+            class="text-3xl sm:text-4xl font-bold mb-3"
+            style={avatar.accentBg ? "color: white;" : `color: #1B2A4A;`}
+          >
+            {avatar.name}
+          </h2>
+          <p
+            class="text-lg italic"
+            style={avatar.accentBg ? "color: #9CA3AF;" : "color: #6B7280;"}
+          >
+            {avatar.tagline}
+          </p>
+        </div>
+
+        <!-- Goals / Pains / Motivation grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+
+          <!-- Goals -->
+          <div
+            class="rounded-xl p-6"
+            style={avatar.accentBg
+              ? "background-color: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);"
+              : "background-color: #F5F7FA; border: 1px solid #E5E7EB;"}
+          >
+            <h3
+              class="text-sm font-bold uppercase tracking-widest mb-4"
+              style="color: #F26522;"
+            >
+              Goals
+            </h3>
+            <ul class="flex flex-col gap-2">
+              {avatar.goals.map((goal) => (
+                <li class="flex items-start gap-2">
+                  <span style="color: #F26522;" class="mt-0.5 shrink-0" aria-hidden="true">→</span>
+                  <span
+                    class="text-sm leading-relaxed"
+                    style={avatar.accentBg ? "color: #D1D5DB;" : "color: #374151;"}
+                  >
+                    {goal}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <!-- Pains -->
+          <div
+            class="rounded-xl p-6"
+            style={avatar.accentBg
+              ? "background-color: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);"
+              : "background-color: #F5F7FA; border: 1px solid #E5E7EB;"}
+          >
+            <h3
+              class="text-sm font-bold uppercase tracking-widest mb-4"
+              style="color: #F26522;"
+            >
+              Pains
+            </h3>
+            <ul class="flex flex-col gap-2">
+              {avatar.pains.map((pain) => (
+                <li class="flex items-start gap-2">
+                  <span class="mt-0.5 shrink-0 text-gray-400" aria-hidden="true">✗</span>
+                  <span
+                    class="text-sm leading-relaxed"
+                    style={avatar.accentBg ? "color: #D1D5DB;" : "color: #374151;"}
+                  >
+                    {pain}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <!-- Motivation -->
+          <div
+            class="rounded-xl p-6"
+            style={avatar.accentBg
+              ? "background-color: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);"
+              : "background-color: #F5F7FA; border: 1px solid #E5E7EB;"}
+          >
+            <h3
+              class="text-sm font-bold uppercase tracking-widest mb-4"
+              style="color: #F26522;"
+            >
+              What Motivates Them
+            </h3>
+            <p
+              class="text-sm leading-relaxed"
+              style={avatar.accentBg ? "color: #D1D5DB;" : "color: #374151;"}
+            >
+              {avatar.motivation}
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div>
+          <a
+            href={avatar.href}
+            class="inline-block text-base font-semibold text-white px-7 py-3.5 rounded transition-opacity hover:opacity-90"
+            style="background-color: #F26522;"
+          >
+            {avatar.cta} →
+          </a>
+        </div>
+      </div>
+    </section>
+  ))}
+
+</MainLayout>

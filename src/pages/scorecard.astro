@@ -1,0 +1,258 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+
+const whatYouGet = [
+  {
+    icon: "📊",
+    title: "Your Sellability Score",
+    detail: "A percentage score across all 8 Drivers of Value so you know exactly where your business stands today.",
+  },
+  {
+    icon: "📄",
+    title: "Personalised PDF Report",
+    detail: "A branded report delivered to your inbox with your results, a breakdown of each driver, and where you rank.",
+  },
+  {
+    icon: "✅",
+    title: "Actionable Improvement Tips",
+    detail: "Specific, practical steps you can take right now to improve your score and increase your business's value.",
+  },
+  {
+    icon: "🔒",
+    title: "100% Confidential",
+    detail: "Your answers and results are private. We'll never share your data, and there's no obligation to work with us.",
+  },
+];
+---
+
+<MainLayout
+  title="Exit Readiness Scorecard — TradeWise"
+  description="Take our free 3-minute Exit Readiness Scorecard to get an instant personalised report on your business's strengths and weaknesses across the 8 Drivers of Value."
+>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="py-24 px-4 text-white text-center" style="background-color: #1B2A4A;">
+    <div class="max-w-3xl mx-auto">
+      <p
+        class="inline-block text-sm font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full mb-6"
+        style="background-color: #F26522; color: white;"
+      >
+        Free Tool — 3 Minutes
+      </p>
+      <h1 class="text-4xl sm:text-5xl font-bold leading-tight mb-6">
+        How Sellable is Your Business?
+      </h1>
+      <p class="text-lg sm:text-xl text-gray-300 leading-relaxed max-w-2xl mx-auto">
+        Take our free 3-minute Exit Readiness Scorecard to get an instant report on your business's strengths and weaknesses across the 8 Drivers of Value.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHAT YOU GET SECTION
+  ============================================================ -->
+  <section class="py-16 px-4" style="background-color: #F5F7FA;">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold" style="color: #1B2A4A;">
+          What You'll Receive
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        {whatYouGet.map((item) => (
+          <div class="bg-white rounded-xl border border-gray-200 p-6 text-center">
+            <span class="text-4xl block mb-3" aria-hidden="true">{item.icon}</span>
+            <h3 class="text-base font-bold mb-2" style="color: #1B2A4A;">{item.title}</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">{item.detail}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FORM SECTION
+  ============================================================ -->
+  <section class="bg-white py-20 px-4">
+    <div class="max-w-2xl mx-auto">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-3" style="color: #1B2A4A;">
+          Take the Scorecard
+        </h2>
+        <p class="text-gray-600">
+          Answer 10 quick questions about your business. No fluff, no trick questions — just an honest look at where you stand.
+        </p>
+      </div>
+
+      <!--
+        PRODUCTION: Replace this placeholder form with your GoHighLevel embed.
+        e.g. <iframe src="https://YOUR-GHL-FORM-URL" ...></iframe>
+        or paste the GHL inline embed script here.
+      -->
+      <div
+        class="rounded-2xl border-2 border-dashed p-10 text-center"
+        style="border-color: #F26522; background-color: #FFF7F2;"
+      >
+        <p class="text-sm font-semibold uppercase tracking-widest mb-2" style="color: #F26522;">
+          GoHighLevel Form Embed
+        </p>
+        <p class="text-gray-500 text-sm mb-6">
+          Replace this block with your GoHighLevel survey embed code.
+        </p>
+
+        <!-- Placeholder form -->
+        <form class="flex flex-col gap-5 text-left" onsubmit="return false;">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-sm font-semibold mb-1.5" style="color: #1B2A4A;" for="first-name">
+                First Name
+              </label>
+              <input
+                id="first-name"
+                type="text"
+                placeholder="e.g. Steve"
+                class="w-full rounded-lg border border-gray-300 px-4 py-3 text-sm focus:outline-none focus:ring-2"
+                style="focus:ring-color: #F26522;"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-semibold mb-1.5" style="color: #1B2A4A;" for="last-name">
+                Last Name
+              </label>
+              <input
+                id="last-name"
+                type="text"
+                placeholder="e.g. Johnson"
+                class="w-full rounded-lg border border-gray-300 px-4 py-3 text-sm focus:outline-none"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-1.5" style="color: #1B2A4A;" for="email">
+              Email Address
+            </label>
+            <input
+              id="email"
+              type="email"
+              placeholder="e.g. steve@abcplumbing.com.au"
+              class="w-full rounded-lg border border-gray-300 px-4 py-3 text-sm focus:outline-none"
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-1.5" style="color: #1B2A4A;" for="trade">
+              What trade are you in?
+            </label>
+            <select
+              id="trade"
+              class="w-full rounded-lg border border-gray-300 px-4 py-3 text-sm text-gray-700 focus:outline-none"
+            >
+              <option value="">Select your trade...</option>
+              <option>Plumbing</option>
+              <option>Electrical</option>
+              <option>HVAC / Air Conditioning</option>
+              <option>Concreting</option>
+              <option>Carpentry / Building</option>
+              <option>Landscaping</option>
+              <option>Painting</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-1.5" style="color: #1B2A4A;" for="revenue">
+              Annual revenue (approximate)
+            </label>
+            <select
+              id="revenue"
+              class="w-full rounded-lg border border-gray-300 px-4 py-3 text-sm text-gray-700 focus:outline-none"
+            >
+              <option value="">Select a range...</option>
+              <option>Under $500k</option>
+              <option>$500k – $1M</option>
+              <option>$1M – $3M</option>
+              <option>$3M – $5M</option>
+              <option>$5M+</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-3" style="color: #1B2A4A;">
+              If you sold your business tomorrow, could it run without you?
+            </label>
+            <div class="flex flex-col gap-2">
+              {["Yes, it's totally systemised", "Mostly, but I'm still involved", "No, it would fall apart without me"].map((opt) => (
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="radio" name="owner-dependency" value={opt} class="accent-orange-500" />
+                  <span class="text-sm text-gray-700">{opt}</span>
+                </label>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-3" style="color: #1B2A4A;">
+              Do you have documented systems and processes for your key operations?
+            </label>
+            <div class="flex flex-col gap-2">
+              {["Yes, everything is documented", "Some things are written down", "It's all in my head"].map((opt) => (
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="radio" name="systems" value={opt} class="accent-orange-500" />
+                  <span class="text-sm text-gray-700">{opt}</span>
+                </label>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-3" style="color: #1B2A4A;">
+              Do you have any recurring revenue (maintenance contracts, service agreements)?
+            </label>
+            <div class="flex flex-col gap-2">
+              {["Yes, it's a significant part of revenue", "A small amount", "No recurring revenue at all"].map((opt) => (
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="radio" name="recurring-revenue" value={opt} class="accent-orange-500" />
+                  <span class="text-sm text-gray-700">{opt}</span>
+                </label>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-3" style="color: #1B2A4A;">
+              What is your primary goal right now?
+            </label>
+            <div class="flex flex-col gap-2">
+              {[
+                "Increase my profit and fix cashflow",
+                "Get off the tools and build a team",
+                "Prepare to sell in the next 2-3 years",
+              ].map((opt) => (
+                <label class="flex items-center gap-3 cursor-pointer">
+                  <input type="radio" name="goal" value={opt} class="accent-orange-500" />
+                  <span class="text-sm text-gray-700">{opt}</span>
+                </label>
+              ))}
+            </div>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full text-base font-semibold text-white py-4 rounded transition-opacity hover:opacity-90 mt-2"
+            style="background-color: #F26522;"
+          >
+            Get My Free Scorecard Report →
+          </button>
+
+          <p class="text-xs text-center text-gray-400">
+            🔒 Your information is 100% confidential. No spam, ever.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</MainLayout>

@@ -1,0 +1,90 @@
+---
+const navLinks = [
+  { label: "Our Services", href: "/services" },
+  { label: "Our System (TOS)", href: "/our-system" },
+  { label: "Who We Help", href: "/who-we-help" },
+  { label: "About", href: "/about" },
+  { label: "Blog", href: "/blog" },
+];
+---
+
+<header class="bg-white shadow-sm sticky top-0 z-50">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+
+      <!-- Logo -->
+      <a href="/" class="text-xl font-bold text-navy" style="color: #1B2A4A;">
+        TRADEWISE
+      </a>
+
+      <!-- Desktop Nav -->
+      <ul class="hidden md:flex items-center gap-8">
+        {navLinks.map((link) => (
+          <li>
+            <a
+              href={link.href}
+              class="text-sm text-gray-700 hover:text-gray-900 transition-colors"
+            >
+              {link.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+
+      <!-- CTA Button -->
+      <a
+        href="/contact"
+        class="hidden md:inline-block text-sm font-semibold text-white px-5 py-2.5 rounded transition-opacity hover:opacity-90"
+        style="background-color: #F26522;"
+      >
+        Book a Discovery Call
+      </a>
+
+      <!-- Hamburger Button -->
+      <button
+        id="menu-toggle"
+        class="md:hidden flex flex-col justify-center items-center w-8 h-8 gap-1.5"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        <span class="hamburger-bar block w-6 h-0.5 bg-gray-800 transition-all duration-300"></span>
+        <span class="hamburger-bar block w-6 h-0.5 bg-gray-800 transition-all duration-300"></span>
+        <span class="hamburger-bar block w-6 h-0.5 bg-gray-800 transition-all duration-300"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden pb-4">
+      <ul class="flex flex-col gap-3">
+        {navLinks.map((link) => (
+          <li>
+            <a
+              href={link.href}
+              class="block text-sm text-gray-700 hover:text-gray-900 py-1 transition-colors"
+            >
+              {link.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+      <a
+        href="/contact"
+        class="mt-4 inline-block text-sm font-semibold text-white px-5 py-2.5 rounded transition-opacity hover:opacity-90"
+        style="background-color: #F26522;"
+      >
+        Book a Discovery Call
+      </a>
+    </div>
+  </nav>
+</header>
+
+<script>
+  const toggle = document.getElementById("menu-toggle");
+  const menu = document.getElementById("mobile-menu");
+
+  toggle?.addEventListener("click", () => {
+    const isOpen = !menu?.classList.contains("hidden");
+    menu?.classList.toggle("hidden", isOpen);
+    toggle.setAttribute("aria-expanded", String(!isOpen));
+  });
+</script>

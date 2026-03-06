@@ -1,0 +1,223 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+
+const problems = [
+  {
+    icon: "👷",
+    heading: "Crews aren't cubicle workers",
+    body: "Managing a team of tradies in the field is nothing like managing office staff. Generic HR advice ignores the reality of early starts, subcontractors, licensing, and the culture of the trades.",
+  },
+  {
+    icon: "💰",
+    heading: "Job-level profitability is invisible",
+    body: "Most trade businesses have no idea whether individual jobs are making or losing money. By the time the P&L lands, it's too late. Generic bookkeeping advice doesn't fix this.",
+  },
+  {
+    icon: "📋",
+    heading: "HSEQ compliance is non-negotiable",
+    body: "Health, Safety, Environment & Quality obligations are a legal reality for every trade business. Generic business coaches don't understand compliance, and the consequences of getting it wrong are serious.",
+  },
+  {
+    icon: "🔧",
+    heading: "The owner is the business",
+    body: "In most trade businesses, the owner is the best tradesperson, the top salesperson, and the only manager. Generic advice to 'delegate more' ignores the reality that there's no one to delegate to.",
+  },
+];
+
+const frameworks = [
+  {
+    name: "Traction / EOS",
+    author: "Gino Wickman",
+    icon: "⚙️",
+    how: "EOS gives us the operating rhythm of the TOS — the weekly Level 10 Meetings, quarterly Rocks, and the V/TO™ that aligns every team member to the same vision. For trades, we adapt the accountability chart to reflect field operations, not a corporate org chart.",
+  },
+  {
+    name: "Built to Sell",
+    author: "John Warrillow",
+    icon: "📈",
+    how: "Built to Sell teaches us to design a business that can be sold. We use Warrillow's 8 Drivers of Value as the scorecard for every decision we make, ensuring every improvement we implement increases the eventual sale price.",
+  },
+  {
+    name: "The Checklist Manifesto",
+    author: "Atul Gawande",
+    icon: "✅",
+    how: "Gawande proved that checklists reduce errors even for the world's best surgeons. We apply this to trade operations — creating job-start, job-end, and safety checklists that remove human error from your field team's daily work.",
+  },
+  {
+    name: "The Value Equation",
+    author: "Alex Hormozi",
+    icon: "💡",
+    how: "Hormozi's framework helps us position and price our clients' services for maximum perceived value. We use it to help trade businesses move away from competing on price and towards commanding a premium for their expertise.",
+  },
+  {
+    name: "Key Person of Influence",
+    author: "Daniel Priestley",
+    icon: "🎯",
+    how: "KPI teaches business owners to build authority in their niche. We use this framework to help trade business owners publish their expertise, build a referral engine, and become the obvious choice in their market.",
+  },
+  {
+    name: "The 4-Hour Work Week",
+    author: "Tim Ferriss",
+    icon: "🕐",
+    how: "Ferriss's obsession with systems, automation, and elimination underpins the entire TOS. We apply his frameworks to identify what only the owner can do, and systematically remove everything else from their plate.",
+  },
+];
+---
+
+<MainLayout
+  title="The Tradie Operating System (TOS) — TradeWise"
+  description="The TOS is our proprietary framework that synthesises 6 world-class business methodologies into a proven, repeatable system for building a valuable trade business."
+>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="py-24 px-4 text-white text-center" style="background-color: #1B2A4A;">
+    <div class="max-w-3xl mx-auto">
+      <p
+        class="inline-block text-sm font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full mb-6"
+        style="background-color: #F26522; color: white;"
+      >
+        Our Methodology
+      </p>
+      <h1 class="text-4xl sm:text-5xl font-bold leading-tight mb-6">
+        The Tradie Operating System (TOS)
+      </h1>
+      <p class="text-lg sm:text-xl text-gray-300 leading-relaxed">
+        The proven, repeatable system for building a valuable trade business.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       THE PROBLEM SECTION
+  ============================================================ -->
+  <section class="bg-white py-20 px-4">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-4" style="color: #1B2A4A;">
+          Why Generic Business Advice Fails Tradies
+        </h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          Most business advice is written for office-based companies with salaried employees and predictable revenue. Trade businesses operate in an entirely different world.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        {problems.map((problem) => (
+          <div class="rounded-xl border border-gray-200 p-7" style="background-color: #F5F7FA;">
+            <div class="flex items-center gap-4 mb-3">
+              <span class="text-3xl" aria-hidden="true">{problem.icon}</span>
+              <h3 class="text-lg font-bold" style="color: #1B2A4A;">{problem.heading}</h3>
+            </div>
+            <p class="text-gray-600 leading-relaxed">{problem.body}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       THE SOLUTION SECTION
+  ============================================================ -->
+  <section class="py-20 px-4 text-white" style="background-color: #1B2A4A;">
+    <div class="max-w-4xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-bold mb-6">
+            The TOS: Built From the Ground Up for Trades
+          </h2>
+          <p class="text-gray-300 leading-relaxed mb-5">
+            The Tradie Operating System isn't a business framework adapted from a corporate playbook. It's a synthesis of the world's best business thinking, evolved over years of working exclusively with trade businesses.
+          </p>
+          <p class="text-gray-300 leading-relaxed">
+            It gives every trade business owner the same thing: a <strong class="text-white">clear vision</strong>, a <strong class="text-white">repeatable operating rhythm</strong>, and a <strong class="text-white">measurable path to maximum business value</strong> — whether that means more profit, more freedom, or a premium exit.
+          </p>
+        </div>
+
+        <!-- TOS stat block -->
+        <div class="grid grid-cols-2 gap-4">
+          <div class="rounded-xl p-6 text-center" style="background-color: rgba(255,255,255,0.08);">
+            <p class="text-4xl font-bold mb-1" style="color: #F26522;">6</p>
+            <p class="text-sm text-gray-400">World-class frameworks synthesised</p>
+          </div>
+          <div class="rounded-xl p-6 text-center" style="background-color: rgba(255,255,255,0.08);">
+            <p class="text-4xl font-bold mb-1" style="color: #F26522;">3</p>
+            <p class="text-sm text-gray-400">Service tiers to suit every stage</p>
+          </div>
+          <div class="rounded-xl p-6 text-center" style="background-color: rgba(255,255,255,0.08);">
+            <p class="text-4xl font-bold mb-1" style="color: #F26522;">1</p>
+            <p class="text-sm text-gray-400">Proven system, built for trades</p>
+          </div>
+          <div class="rounded-xl p-6 text-center" style="background-color: rgba(255,255,255,0.08);">
+            <p class="text-4xl font-bold mb-1" style="color: #F26522;">100%</p>
+            <p class="text-sm text-gray-400">Trade business focused</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       THE 6 FRAMEWORKS SECTION
+  ============================================================ -->
+  <section class="py-20 px-4" style="background-color: #F5F7FA;">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-4" style="color: #1B2A4A;">
+          The 6 Frameworks Inside the TOS
+        </h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          We didn't reinvent the wheel. We took the best wheels in the world and built them into a single vehicle designed specifically for trade businesses.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-6">
+        {frameworks.map((fw, i) => (
+          <div class="bg-white rounded-xl border border-gray-200 p-7 grid grid-cols-1 md:grid-cols-[auto_1fr] gap-6 items-start">
+            <!-- Icon + label -->
+            <div class="flex md:flex-col items-center md:items-center gap-4 md:gap-2 md:w-32 md:text-center shrink-0">
+              <div
+                class="w-14 h-14 rounded-full flex items-center justify-center text-2xl shrink-0"
+                style="background-color: #F5F7FA; border: 2px solid #F26522;"
+                aria-hidden="true"
+              >
+                {fw.icon}
+              </div>
+              <div>
+                <p class="font-bold text-sm leading-snug" style="color: #1B2A4A;">{fw.name}</p>
+                <p class="text-xs text-gray-500">{fw.author}</p>
+              </div>
+            </div>
+            <!-- Description -->
+            <div>
+              <p class="text-gray-600 leading-relaxed">{fw.how}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA SECTION
+  ============================================================ -->
+  <section class="py-20 px-4 text-white text-center" style="background-color: #1B2A4A;">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+        Want to See How the TOS Can Transform Your Business?
+      </h2>
+      <p class="text-gray-300 text-lg mb-8">
+        Take the free Exit Readiness Scorecard and get a personalised report on where your business stands today.
+      </p>
+      <a
+        href="/scorecard"
+        class="inline-block text-base font-semibold text-white px-8 py-4 rounded transition-opacity hover:opacity-90"
+        style="background-color: #F26522;"
+      >
+        Take the Exit Readiness Scorecard
+      </a>
+    </div>
+  </section>
+
+</MainLayout>

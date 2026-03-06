@@ -1,0 +1,173 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+
+const pains = [
+  { icon: "💸", label: "Tight cashflow" },
+  { icon: "📋", label: "Hate the paperwork" },
+  { icon: "🔢", label: "Don't know your numbers" },
+  { icon: "🕳️", label: "Leaking profit" },
+];
+
+const deliverables = [
+  {
+    title: "Business Diagnostic Report",
+    detail: "A full assessment covering Legal, Finance, HR, Operations, and Owner Dependency.",
+  },
+  {
+    title: "12-Month Strategic Action Plan",
+    detail: "A clear, prioritised roadmap with quarterly Rocks so you always know what to work on next.",
+  },
+  {
+    title: "90-Minute Strategy Presentation",
+    detail: "We walk you through the full findings and plan so you leave with total clarity.",
+  },
+];
+---
+
+<MainLayout
+  title="The Blueprint — TradeWise"
+  description="For a fixed, one-time investment of $7,500, TradeWise delivers a comprehensive business diagnostic and a clear 12-month action plan to increase your profitability and business value."
+>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="py-24 px-4 text-white text-center" style="background-color: #1B2A4A;">
+    <div class="max-w-3xl mx-auto">
+      <!-- Label -->
+      <p
+        class="inline-block text-sm font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full mb-6"
+        style="background-color: #F26522; color: white;"
+      >
+        Tier 1 — The Blueprint
+      </p>
+      <h1 class="text-4xl sm:text-5xl font-bold leading-tight mb-6">
+        The Blueprint: Your 12-Month Action Plan
+      </h1>
+      <p class="text-lg sm:text-xl text-gray-300 leading-relaxed">
+        For a fixed, one-time investment, we deliver a comprehensive diagnostic and a clear roadmap to increase your business's value and profitability. No ongoing commitment, just a powerful plan.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROBLEMS SOLVED SECTION
+  ============================================================ -->
+  <section class="bg-white py-20 px-4">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold" style="color: #1B2A4A;">
+          Sound Familiar?
+        </h2>
+        <p class="mt-4 text-gray-600 text-lg">
+          If you're nodding at any of these, The Blueprint was built for you.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        {pains.map((pain) => (
+          <div
+            class="flex items-center gap-4 p-6 rounded-xl border border-gray-200"
+            style="background-color: #F5F7FA;"
+          >
+            <span class="text-3xl shrink-0" aria-hidden="true">{pain.icon}</span>
+            <p class="text-lg font-semibold" style="color: #1B2A4A;">{pain.label}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DELIVERABLES SECTION
+  ============================================================ -->
+  <section class="py-20 px-4" style="background-color: #F5F7FA;">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-4" style="color: #1B2A4A;">
+          Here's Exactly What You Get
+        </h2>
+        <p class="text-lg text-gray-600">
+          One fixed investment of
+          <span class="font-bold" style="color: #F26522;">$7,500</span>.
+          No surprises.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-5">
+        {deliverables.map((item) => (
+          <div class="flex items-start gap-5 bg-white rounded-xl border border-gray-200 p-6">
+            <!-- Checkmark -->
+            <div
+              class="w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-0.5"
+              style="background-color: #F26522;"
+              aria-hidden="true"
+            >
+              <svg class="w-4 h-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-lg font-bold mb-1" style="color: #1B2A4A;">{item.title}</p>
+              <p class="text-gray-600 leading-relaxed">{item.detail}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ROI SECTION
+  ============================================================ -->
+  <section class="py-20 px-4 text-white" style="background-color: #1B2A4A;">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-6">
+        A 9-Hour Investment for a $500k+ Return
+      </h2>
+      <p class="text-lg text-gray-300 leading-relaxed">
+        For a total of <strong class="text-white">9 hours of your time</strong>, we give you a plan designed to increase your business value by an estimated
+        <strong class="text-white">$500k – $1.5M</strong>.
+        This is the lowest-risk, highest-return investment you can make in your business.
+      </p>
+
+      <!-- Visual stat callout -->
+      <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+        <div class="rounded-xl p-6" style="background-color: rgba(255,255,255,0.08);">
+          <p class="text-4xl font-bold mb-1" style="color: #F26522;">$7,500</p>
+          <p class="text-sm text-gray-400">Fixed investment</p>
+        </div>
+        <div class="rounded-xl p-6" style="background-color: rgba(255,255,255,0.08);">
+          <p class="text-4xl font-bold mb-1" style="color: #F26522;">9 hrs</p>
+          <p class="text-sm text-gray-400">Of your time</p>
+        </div>
+        <div class="rounded-xl p-6" style="background-color: rgba(255,255,255,0.08);">
+          <p class="text-4xl font-bold mb-1" style="color: #F26522;">$500k+</p>
+          <p class="text-sm text-gray-400">Estimated value uplift</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA SECTION
+  ============================================================ -->
+  <section class="bg-white py-20 px-4 text-center">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-4" style="color: #1B2A4A;">
+        Ready to Get Your Blueprint?
+      </h2>
+      <p class="text-lg text-gray-600 mb-8">
+        Book a free, no-obligation discovery call to get started.
+      </p>
+      <a
+        href="/contact"
+        class="inline-block text-base font-semibold text-white px-8 py-4 rounded transition-opacity hover:opacity-90"
+        style="background-color: #F26522;"
+      >
+        Book a Discovery Call
+      </a>
+    </div>
+  </section>
+
+</MainLayout>

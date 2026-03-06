@@ -1,17 +1,306 @@
 ---
+import MainLayout from '../layouts/MainLayout.astro';
 
+const avatars = [
+  {
+    desire: "I want more",
+    emphasis: "PROFIT.",
+    href: "/services/the-blueprint",
+    description:
+      "You're good at your trade but hate the paperwork. You want to fix your cashflow and increase your profit without working more hours.",
+    cta: "Show me The Blueprint",
+  },
+  {
+    desire: "I want more",
+    emphasis: "FREEDOM.",
+    href: "/services/the-lifestyle-builder",
+    description:
+      "You've built a team but you're still stuck on the tools, putting out fires. You want to build a business that can run without you, so you can finally take a proper holiday.",
+    cta: "Show me The Lifestyle Builder",
+  },
+  {
+    desire: "I want a premium",
+    emphasis: "EXIT.",
+    href: "/services/the-exit-accelerator",
+    description:
+      "You're thinking about retirement and want to sell your life's work for the highest possible price. You need to prepare your business for a smooth, profitable exit.",
+    cta: "Show me The Exit Accelerator",
+  },
+];
+
+const frameworks = [
+  { name: "Traction / EOS", icon: "⚙️", desc: "Entrepreneurial Operating System" },
+  { name: "Built to Sell", icon: "📈", desc: "John Warrilow" },
+  { name: "The Checklist Manifesto", icon: "✅", desc: "Atul Gawande" },
+  { name: "Value Equation", icon: "💡", desc: "Alex Hormozi" },
+  { name: "Key Person of Influence", icon: "🎯", desc: "Daniel Priestley" },
+  { name: "The 4-Hour Work Week", icon: "🕐", desc: "Tim Ferriss" },
+];
+
+const steps = [
+  {
+    number: "01",
+    title: "Blueprint",
+    description:
+      "We start with a comprehensive diagnostic of your business to create a clear 12-month action plan.",
+  },
+  {
+    number: "02",
+    title: "Implementation",
+    description:
+      "Our team embeds into your business and starts executing the plan, running your back-office for you.",
+  },
+  {
+    number: "03",
+    title: "Acceleration",
+    description:
+      "We provide ongoing strategic guidance to help you achieve your ultimate goal, whether it's lifestyle freedom or a multi-million dollar exit.",
+  },
+];
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<MainLayout
+  title="TradeWise — Build a Trade Business That Works Without You"
+  description="TradeWise implements the Tradie Operating System (TOS) to help trade business owners build more profit, more freedom, and a premium exit."
+>
+
+  <!-- ============================================================
+       1. HERO SECTION
+  ============================================================ -->
+  <section
+    class="relative flex items-center justify-center min-h-screen text-white text-center px-4"
+  >
+    <!-- Background image -->
+    <div
+      class="absolute inset-0 bg-cover bg-center"
+      style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80');"
+      aria-hidden="true"
+    ></div>
+    <!-- Navy overlay -->
+    <div
+      class="absolute inset-0"
+      style="background-color: #1B2A4A; opacity: 0.88;"
+      aria-hidden="true"
+    ></div>
+
+    <!-- Content -->
+    <div class="relative z-10 max-w-3xl mx-auto">
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+        Your Business is an Asset.<br />We Help You Build It.
+      </h1>
+      <p class="text-lg sm:text-xl text-gray-300 mb-10 max-w-2xl mx-auto leading-relaxed">
+        Whether you want more profit, more freedom, or a premium exit, the path is the same: building a business that runs without you. We implement our proven Tradie Operating System (TOS) to make it happen.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a
+          href="/scorecard"
+          class="inline-block text-base font-semibold text-white px-7 py-3.5 rounded transition-opacity hover:opacity-90 w-full sm:w-auto"
+          style="background-color: #F26522;"
+        >
+          Take the Exit Readiness Scorecard
+        </a>
+        <a
+          href="/contact"
+          class="inline-block text-base font-semibold text-white px-7 py-3.5 rounded border-2 border-white hover:bg-white hover:text-gray-900 transition-colors w-full sm:w-auto"
+        >
+          Book a Discovery Call
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       2. WHO WE HELP SECTION
+  ============================================================ -->
+  <section class="bg-white py-20 px-4">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold" style="color: #1B2A4A;">
+          Which Stage Are You At?
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        {avatars.map((avatar) => (
+          <a
+            href={avatar.href}
+            class="group flex flex-col rounded-xl border border-gray-200 p-8 hover:shadow-lg transition-all duration-200"
+            style="hover:border-color: #F26522;"
+          >
+            <p class="text-base text-gray-500 mb-1">{avatar.desire}</p>
+            <h3 class="text-3xl font-bold mb-5" style="color: #F26522;">
+              {avatar.emphasis}
+            </h3>
+            <p class="text-gray-600 leading-relaxed flex-grow">
+              {avatar.description}
+            </p>
+            <span
+              class="mt-8 inline-flex items-center text-sm font-semibold gap-1 group-hover:underline"
+              style="color: #F26522;"
+            >
+              {avatar.cta} →
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3. OUR SYSTEM (TOS) SECTION
+  ============================================================ -->
+  <section class="py-20 px-4" style="background-color: #F5F7FA;">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-6" style="color: #1B2A4A;">
+        The Proven System for Trade Businesses
+      </h2>
+      <p class="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto mb-14">
+        We don't use guesswork. We implement the Tradie Operating System (TOS) — our proprietary framework that synthesises 6 world-class business methodologies into a repeatable system for the trades.
+      </p>
+
+      <!-- Framework logos / icons -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 mb-14">
+        {frameworks.map((fw) => (
+          <div class="flex flex-col items-center gap-2 p-4 bg-white rounded-xl border border-gray-200">
+            <span class="text-3xl" aria-hidden="true">{fw.icon}</span>
+            <p class="text-sm font-semibold leading-snug text-center" style="color: #1B2A4A;">
+              {fw.name}
+            </p>
+            <p class="text-xs text-gray-500 text-center">{fw.desc}</p>
+          </div>
+        ))}
+      </div>
+
+      <a
+        href="/our-system"
+        class="inline-block text-base font-semibold text-white px-7 py-3.5 rounded transition-opacity hover:opacity-90"
+        style="background-color: #F26522;"
+      >
+        Learn More About the TOS
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. HOW IT WORKS SECTION
+  ============================================================ -->
+  <section class="bg-white py-20 px-4">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl sm:text-4xl font-bold" style="color: #1B2A4A;">
+          Our 3-Step Implementation Process
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 relative">
+        {steps.map((step, i) => (
+          <div class="flex flex-col items-center text-center relative">
+            <!-- Step number -->
+            <div
+              class="w-16 h-16 rounded-full flex items-center justify-center text-white text-xl font-bold mb-5 shrink-0"
+              style="background-color: #F26522;"
+            >
+              {step.number}
+            </div>
+            <!-- Connector line (hidden on mobile, shown between columns) -->
+            {i < steps.length - 1 && (
+              <div
+                class="hidden md:block absolute top-8 left-[calc(50%+2.5rem)] w-[calc(100%-5rem)] h-0.5"
+                style="background-color: #F26522; opacity: 0.3;"
+                aria-hidden="true"
+              ></div>
+            )}
+            <h3 class="text-xl font-bold mb-3" style="color: #1B2A4A;">
+              {step.title}
+            </h3>
+            <p class="text-gray-600 leading-relaxed">{step.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. TESTIMONIAL SECTION
+  ============================================================ -->
+  <section class="py-20 px-4" style="background-color: #F5F7FA;">
+    <div class="max-w-3xl mx-auto text-center">
+      <!-- Quote mark -->
+      <div class="text-6xl font-serif leading-none mb-6" style="color: #F26522;" aria-hidden="true">&ldquo;</div>
+      <blockquote class="text-xl sm:text-2xl text-gray-800 leading-relaxed mb-8 font-medium">
+        Working with TradeWise was the best investment I've ever made. They didn't just give me advice; they did the work. My profit is up 30%, and I'm home for dinner every night.
+      </blockquote>
+      <div class="flex flex-col items-center gap-1">
+        <p class="font-semibold" style="color: #1B2A4A;">[Placeholder Name]</p>
+        <p class="text-sm text-gray-500">Plumbing Contractor, Brisbane</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. FINAL CTA SECTION
+  ============================================================ -->
+  <section class="py-20 px-4 text-white text-center" style="background-color: #1B2A4A;">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-8">
+        Ready to Build a More Valuable Business?
+      </h2>
+      <a
+        href="/scorecard"
+        class="inline-block text-base font-semibold text-white px-8 py-4 rounded transition-opacity hover:opacity-90"
+        style="background-color: #F26522;"
+      >
+        Take the Free Exit Readiness Scorecard
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ Schema -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the Tradie Operating System (TOS)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Tradie Operating System (TOS) is a proprietary framework developed by TradeWise Group that synthesises 6 world-class business methodologies — including Traction/EOS, Built to Sell, and The 4-Hour Work Week — into a single, repeatable system designed specifically for Australian trade businesses. It gives trade business owners a clear vision, an operating rhythm, and a measurable path to maximum business value."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are you business coaches?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. We are implementation partners, not coaches. We don't just give you advice and send you on your way. We embed our team into your business and do the work — running your back-office, installing your systems, and executing your plan alongside you."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the first step to working with TradeWise?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The best first step is to take our free Exit Readiness Scorecard. It takes 3 minutes and gives you an instant personalised report on your business's strengths and weaknesses across the 8 Drivers of Value. Alternatively, you can book a free discovery call directly to speak with our team."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What types of trade businesses do you work with?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We work with trade business owners across all trades — including plumbing, electrical, HVAC, concreting, carpentry, landscaping, and more. Our three service tiers are designed to suit owners at every stage: those wanting more profit (The Blueprint), more freedom (The Lifestyle Builder), and those planning a premium exit (The Exit Accelerator)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does it cost to work with TradeWise?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our services are offered in three tiers. The Blueprint is a one-time fixed investment of $7,500. The Lifestyle Builder is $3,500 + GST per month plus a 10% profit share. The Exit Accelerator is $6,000 + GST per month plus a 15% profit share and a 3% exit fee. We also offer a free Exit Readiness Scorecard as a no-obligation starting point."
+        }
+      }
+    ]
+  })} />
+
+</MainLayout>

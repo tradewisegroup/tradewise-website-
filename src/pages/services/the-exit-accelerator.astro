@@ -1,0 +1,216 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+
+const drivers = [
+  {
+    number: "01",
+    driver: "Financial Performance",
+    trades: "Clean P&L, strong net profit margins, and accurate monthly management accounts your buyer can trust.",
+  },
+  {
+    number: "02",
+    driver: "Growth Potential",
+    trades: "A documented pipeline, growth strategy, and evidence that revenue will continue rising after you leave.",
+  },
+  {
+    number: "03",
+    driver: "Switzerland Structure",
+    trades: "No single customer, supplier, or employee represents more than 15% of your revenue or operations.",
+  },
+  {
+    number: "04",
+    driver: "Valuation Teeter-Totter",
+    trades: "Maximising recurring revenue through maintenance contracts, service agreements, and retainer clients.",
+  },
+  {
+    number: "05",
+    driver: "Recurring Revenue",
+    trades: "Maintenance contracts, service agreements, and retainer clients that guarantee revenue month after month.",
+  },
+  {
+    number: "06",
+    driver: "Monopoly Control",
+    trades: "A defensible niche, strong brand, and reputation that makes your business hard to replicate.",
+  },
+  {
+    number: "07",
+    driver: "Customer Satisfaction",
+    trades: "A documented NPS score, Google review strategy, and repeat-client rate that proves your service quality.",
+  },
+  {
+    number: "08",
+    driver: "Hub & Spoke",
+    trades: "A management team and documented systems that mean the business runs without you — the #1 value driver.",
+  },
+];
+
+const deliverables = [
+  {
+    icon: "📐",
+    title: "Business Valuation & Exit Roadmap",
+    detail: "We establish your current business value and build a clear, step-by-step roadmap to reach your target sale price.",
+  },
+  {
+    icon: "📞",
+    title: "Fortnightly Strategy Calls",
+    detail: "Regular accountability calls with your dedicated TradeWise strategist to keep your exit plan on track.",
+  },
+  {
+    icon: "📊",
+    title: "\"Sellability Score\" Dashboard",
+    detail: "A live dashboard tracking your progress across all 8 Drivers of Value so you always know exactly where you stand.",
+  },
+  {
+    icon: "👥",
+    title: "Management Team Development & Mentoring",
+    detail: "We identify, develop, and mentor the leaders who will run the business after you — the most critical factor in a premium sale.",
+  },
+  {
+    icon: "🗂️",
+    title: "Due Diligence Preparation & Data Room Management",
+    detail: "We prepare every document a sophisticated buyer will ask for and manage your secure data room so the sale process is smooth.",
+  },
+  {
+    icon: "🤝",
+    title: "Broker & Buyer Liaison",
+    detail: "We work alongside your business broker to present your business compellingly and support negotiations to maximise your final sale price.",
+  },
+];
+---
+
+<MainLayout
+  title="The Exit Accelerator — TradeWise"
+  description="Our premium service for trade business owners planning a profitable exit in the next 2–3 years. We implement the TOS with a laser focus on the 8 Drivers of Value."
+>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="py-24 px-4 text-white text-center" style="background-color: #1B2A4A;">
+    <div class="max-w-3xl mx-auto">
+      <p
+        class="inline-block text-sm font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full mb-6"
+        style="background-color: #F26522; color: white;"
+      >
+        Tier 3 — The Exit Accelerator
+      </p>
+      <h1 class="text-4xl sm:text-5xl font-bold leading-tight mb-6">
+        The Exit Accelerator: Maximise Your Sale Price
+      </h1>
+      <p class="text-lg sm:text-xl text-gray-300 leading-relaxed">
+        Our premium service for owners planning a profitable exit in the next 2–3 years. We implement the TOS with a laser focus on the 8 Drivers of Value to prepare your business for a premium sale.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       8 DRIVERS OF VALUE SECTION
+  ============================================================ -->
+  <section class="bg-white py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-4" style="color: #1B2A4A;">
+          The 8 Drivers of Value
+        </h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          Based on John Warrillow's <em>Built to Sell</em> framework, these are the 8 factors that determine what a sophisticated buyer will pay for your business.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        {drivers.map((driver) => (
+          <div class="rounded-xl border border-gray-200 p-6 flex flex-col gap-3" style="background-color: #F5F7FA;">
+            <div class="flex items-center gap-3">
+              <span class="text-xs font-bold uppercase tracking-widest" style="color: #F26522;">{driver.number}</span>
+              <h3 class="text-base font-bold" style="color: #1B2A4A;">{driver.driver}</h3>
+            </div>
+            <p class="text-sm text-gray-600 leading-relaxed">{driver.trades}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       OUR ROLE IN YOUR EXIT SECTION
+  ============================================================ -->
+  <section class="py-20 px-4" style="background-color: #F5F7FA;">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-4" style="color: #1B2A4A;">
+          Our Role in Your Exit
+        </h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          We become your exit team — doing the strategic and operational heavy lifting so you can focus on running the business right up until settlement day.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        {deliverables.map((item) => (
+          <div class="bg-white rounded-xl border border-gray-200 p-7 flex items-start gap-5">
+            <span class="text-3xl shrink-0" aria-hidden="true">{item.icon}</span>
+            <div>
+              <h3 class="text-base font-bold mb-2" style="color: #1B2A4A;">{item.title}</h3>
+              <p class="text-gray-600 text-sm leading-relaxed">{item.detail}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PRICING SECTION
+  ============================================================ -->
+  <section class="py-20 px-4 text-white text-center" style="background-color: #1B2A4A;">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-10">
+        A Strategic Investment for a Multi-Million Dollar Return
+      </h2>
+
+      <div class="rounded-2xl p-10" style="background-color: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);">
+        <p class="text-5xl font-bold mb-2" style="color: #F26522;">
+          $6,000
+          <span class="text-2xl font-semibold text-gray-300">+ GST / month</span>
+        </p>
+
+        <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3 text-sm">
+          <span class="rounded-full px-4 py-1.5 font-semibold text-white" style="background-color: rgba(242,101,34,0.25); border: 1px solid #F26522;">
+            + 15% Profit Share
+          </span>
+          <span class="rounded-full px-4 py-1.5 font-semibold text-white" style="background-color: rgba(242,101,34,0.25); border: 1px solid #F26522;">
+            + 3% Exit Fee
+          </span>
+        </div>
+
+        <div class="w-16 h-0.5 mx-auto my-7" style="background-color: #F26522;"></div>
+
+        <p class="text-gray-300 text-lg leading-relaxed">
+          We only succeed when you do. Our fee structure ensures our incentives are <strong class="text-white">perfectly aligned with yours</strong> — getting you the highest possible sale price.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA SECTION
+  ============================================================ -->
+  <section class="bg-white py-20 px-4 text-center">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-4" style="color: #1B2A4A;">
+        Ready to Plan Your Premium Exit?
+      </h2>
+      <p class="text-lg text-gray-600 mb-8">
+        Book a confidential strategy call with our founder.
+      </p>
+      <a
+        href="/contact"
+        class="inline-block text-base font-semibold text-white px-8 py-4 rounded transition-opacity hover:opacity-90"
+        style="background-color: #F26522;"
+      >
+        Book a Confidential Strategy Call
+      </a>
+    </div>
+  </section>
+
+</MainLayout>
